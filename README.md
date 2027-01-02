@@ -1,2 +1,3 @@
-# usphinx-mods
-Underview Sphinx Python Modules
+# usphinx-depends
+
+Underview Sphinx Documentation Dependencies.
